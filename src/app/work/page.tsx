@@ -91,7 +91,10 @@ function CaseStudies({
 const playgrounds = [
   { name: 'Google', detail: 'Ex-Student Ambassador 2026' },
   { name: 'Google Developers Group', detail: 'Community Associate' },
-  { name: 'Universitas Pamulang', detail: 'IT Specialist · Lab Assistant · Web Admin' },
+  {
+    name: 'Universitas Pamulang',
+    detail: 'IT Specialist · Lab Assistant · Web Admin',
+  },
   { name: 'Matcha Labs', detail: 'Founder & Project Manager' },
   { name: 'ShopeePay SPARK', detail: 'Digital Growth Agent' },
   { name: 'DBS Coding Camp', detail: 'Full-Stack Web Developer Cohort' },
@@ -120,7 +123,9 @@ function Playgrounds() {
                   <p className="font-display text-lg font-semibold text-foreground">
                     {item.name}
                   </p>
-                  <p className="mt-1 text-sm text-muted-foreground">{item.detail}</p>
+                  <p className="mt-1 text-sm text-muted-foreground">
+                    {item.detail}
+                  </p>
                 </Border>
               </FadeIn>
             </li>

@@ -45,7 +45,9 @@ function Ecosystem() {
                     <p className="font-display text-lg font-semibold tracking-tight text-surface-inverted-foreground">
                       {org.name}
                     </p>
-                    <p className="mt-1 text-xs text-surface-inverted-muted">{org.tag}</p>
+                    <p className="mt-1 text-xs text-surface-inverted-muted">
+                      {org.tag}
+                    </p>
                   </div>
                 </FadeIn>
               </li>

@@ -29,7 +29,9 @@ export function SectionIntro({
               <span
                 className={clsx(
                   'mb-6 block font-display text-base font-semibold',
-                  invert ? 'text-surface-inverted-foreground' : 'text-foreground',
+                  invert
+                    ? 'text-surface-inverted-foreground'
+                    : 'text-foreground',
                 )}
               >
                 {eyebrow}

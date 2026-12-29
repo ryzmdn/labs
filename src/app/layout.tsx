@@ -24,7 +24,10 @@ export const metadata: Metadata = {
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className="h-full bg-surface-inverted text-base antialiased">
+    <html
+      lang="en"
+      className="h-full bg-surface-inverted text-base antialiased"
+    >
       <body className="flex min-h-full flex-col">
         <RootLayout>{children}</RootLayout>
       </body>

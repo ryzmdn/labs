@@ -12,7 +12,10 @@ export function List({
 }) {
   return (
     <FadeInStagger>
-      <ul role="list" className={clsx('text-base text-muted-foreground', className)}>
+      <ul
+        role="list"
+        className={clsx('text-base text-muted-foreground', className)}
+      >
         {children}
       </ul>
     </FadeInStagger>
