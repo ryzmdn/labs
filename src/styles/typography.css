@@ -1,0 +1,189 @@
+.typography {
+  color: var(--foreground);
+  font-size: var(--text-xl);
+  line-height: var(--text-xl--line-height);
+
+  --shiki-foreground: var(--surface-inverted-foreground);
+  --shiki-background: var(--surface-inverted);
+  --shiki-token-constant: var(--surface-inverted-muted);
+  --shiki-token-string: var(--surface-inverted-muted);
+  --shiki-token-comment: var(--muted-foreground);
+  --shiki-token-keyword: var(--surface-inverted-muted);
+  --shiki-token-parameter: var(--surface-inverted-muted);
+  --shiki-token-function: var(--surface-inverted-foreground);
+  --shiki-token-string-expression: var(--surface-inverted-foreground);
+  --shiki-token-punctuation: var(--surface-inverted-muted);
+
+  :where(.typography > *) {
+    margin-top: calc(var(--spacing) * 6);
+    margin-bottom: calc(var(--spacing) * 6);
+  }
+
+  /* Headings */
+  :where(h2) {
+    font-weight: var(--font-weight-semibold);
+    font-family: var(--font-display);
+    font-variation-settings: var(--font-display--font-variation-settings);
+    font-size: var(--text-2xl);
+    line-height: var(--text-2xl--line-height);
+    margin-top: calc(var(--spacing) * 16);
+  }
+
+  :where(h3) {
+    font-weight: var(--font-weight-semibold);
+    font-family: var(--font-display);
+    font-variation-settings: var(--font-display--font-variation-settings);
+    font-size: var(--text-xl);
+    line-height: var(--text-xl--line-height);
+    margin-top: calc(var(--spacing) * 10);
+  }
+
+  :where(h2 + h3) {
+    margin-top: 0;
+  }
+
+  /* Lists */
+  :where(ul, ol) {
+    padding-left: 1.5rem;
+  }
+
+  :where(ul) {
+    list-style-type: disc;
+  }
+
+  :where(ol) {
+    list-style-type: decimal;
+  }
+
+  :where(li) {
+    padding-left: calc(var(--spacing) * 3);
+    margin-top: calc(var(--spacing) * 6);
+  }
+
+  :where(li)::marker {
+    color: var(--muted-foreground);
+  }
+
+  :where(li > *),
+  :where(li li) {
+    margin-top: calc(var(--spacing) * 4);
+  }
+
+  :where(ol > li)::marker {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-semibold);
+  }
+
+  /* Tables */
+  :where(table) {
+    width: 100%;
+    text-align: left;
+    font-size: var(--text-base);
+    line-height: var(--text-base--line-height);
+  }
+
+  :where(th) {
+    font-weight: var(--font-weight-semibold);
+  }
+
+  :where(thead th) {
+    padding-bottom: calc(var(--spacing) * 6);
+    border-bottom: 1px solid var(--foreground);
+  }
+
+  :where(td) {
+    vertical-align: top;
+    padding-top: calc(var(--spacing) * 6);
+    padding-bottom: calc(var(--spacing) * 6);
+    border-bottom: 1px solid
+      color-mix(in oklab, var(--foreground) 10%, transparent);
+  }
+
+  :where(:is(th, td):not(:last-child)) {
+    padding-right: calc(var(--spacing) * 6);
+  }
+
+  /* Code blocks */
+  :where(pre) {
+    display: flex;
+    background-color: var(--surface-inverted);
+    border-radius: var(--radius-4xl);
+    overflow-x: auto;
+    margin-top: calc(var(--spacing) * 10);
+    margin-bottom: calc(var(--spacing) * 10);
+    margin-left: calc(var(--spacing) * -6);
+    margin-right: calc(var(--spacing) * -6);
+
+    @variant sm {
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
+
+  :where(pre code) {
+    flex: none;
+    padding: calc(var(--spacing) * 8) calc(var(--spacing) * 6);
+    font-size: var(--text-base);
+    line-height: calc(var(--spacing) * 8);
+    color: var(--surface-inverted-foreground);
+
+    @variant sm {
+      padding: calc(var(--spacing) * 10);
+    }
+  }
+
+  /* <hr> */
+  :where(hr) {
+    border-color: color-mix(
+      in oklab,
+      var(--foreground) 10%,
+      transparent
+    );
+    margin-top: calc(var(--spacing) * 24);
+    margin-bottom: calc(var(--spacing) * 24);
+  }
+
+  /* Inline text */
+  :where(a) {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.15em;
+    text-decoration-skip-ink: none;
+    font-weight: var(--font-weight-semibold);
+  }
+
+  :where(strong) {
+    font-weight: var(--font-weight-semibold);
+  }
+
+  :where(code:not(pre code)) {
+    font-size: calc(18 / 20 * 1em);
+    font-weight: var(--font-weight-semibold);
+
+    &::before,
+    &::after {
+      content: '`';
+    }
+  }
+
+  :where(h2 code, h3 code) {
+    font-weight: var(--font-weight-bold);
+  }
+
+  /* Figures */
+  :where(figure) {
+    margin-top: calc(var(--spacing) * 32);
+    margin-bottom: calc(var(--spacing) * 32);
+  }
+
+  /* Spacing overrides */
+  :where(.typography:first-child > :first-child),
+  :where(li > :first-child) {
+    margin-top: 0 !important;
+  }
+
+  :where(.typography:last-child > :last-child),
+  :where(li > :last-child) {
+    margin-bottom: 0 !important;
+  }
+}

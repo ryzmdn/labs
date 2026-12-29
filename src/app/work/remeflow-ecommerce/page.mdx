@@ -1,0 +1,64 @@
+import logo from '@/images/labs/remeflow-mark.svg'
+import imageHero from './hero.jpg'
+
+export const caseStudy = {
+  client: 'RemeFlow Digital Agency',
+  title: 'Automated digital asset e-commerce with zero manual chaos',
+  description:
+    'Built an end-to-end digital asset e-commerce platform with automated payment verification and smart license management to supercharge RemeFlow Digital Agency operations.',
+  summary: [
+    'Selling digital assets manually is a total time-sink. RLabs engineered a full-stack e-commerce platform integrating payment automation and real-time license key management from scratch.',
+    'Documented and published as “Rancang Bangun E-Commerce Aset Digital Terintegrasi Otomatisasi Pembayaran dan Manajemen Lisensi”, turning manual agency ops into a self-running digital storefront.',
+  ],
+  logo,
+  image: { src: imageHero },
+  date: '2026-09',
+  service: 'Full-Stack E-Commerce, Payment & License Automation',
+  testimonial: {
+    author: { name: 'Rizky Ramadhan', role: 'Lead Architect, RLabs' },
+    content:
+      'Automating payments and license delivery cut out the boring admin grind completely — buyers check out, keys generate instantly, and the agency scales without breaking a sweat.',
+  },
+}
+
+export const metadata = {
+  title: `${caseStudy.client} — Lab Experiment`,
+  description: caseStudy.description,
+}
+
+## Overview
+
+RemeFlow Digital Agency needed a way to ship digital products at scale without manually verifying every transfer or emailing license keys one by one. In RLabs, we treated this like a proper systems architecture problem — not just slapping a template together.
+
+We architected a full-stack e-commerce engine with automated payment gateway webhooks, instant license provisioning, and a clean buyer dashboard. Every transaction flows end-to-end with zero friction: payment confirmed, license minted, download unlocked.
+
+The build was also spotlighted in our academic & media publication (*Mahasiswa UNPAM Kembangkan Platform E-Commerce Aset Digital Terintegrasi untuk Optimalkan Operasional RemeFlow Digital Agency*).
+
+## What RLabs cooked
+
+<TagList>
+  <TagListItem>Full-Stack Web App</TagListItem>
+  <TagListItem>Payment Automation</TagListItem>
+  <TagListItem>License Management</TagListItem>
+  <TagListItem>Cloud &amp; QA</TagListItem>
+</TagList>
+
+<Blockquote
+  author={{ name: 'Rizky Ramadhan', role: 'Lead Architect, RLabs' }}
+  image={{
+    src: 'https://res.cloudinary.com/dhaonb1vn/image/upload/v1797419749/IMG_20261216_181429_pbljlm.png',
+    width: 500,
+    height: 640,
+  }}
+>
+  Automating payments and license delivery cut out the boring admin grind
+  completely — buyers check out, keys generate instantly, and the agency scales
+  without breaking a sweat.
+</Blockquote>
+
+<StatList>
+  <StatListItem value="100%" label="Automated license delivery" />
+  <StatListItem value="0" label="Manual payment checks" />
+  <StatListItem value="24/7" label="Instant digital fulfillment" />
+  <StatListItem value="2x" label="Published research &amp; press" />
+</StatList>
