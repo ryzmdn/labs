@@ -16,7 +16,11 @@ function Office({
         invert ? 'text-surface-inverted-muted' : 'text-muted-foreground',
       )}
     >
-      <strong className={invert ? 'text-surface-inverted-foreground' : 'text-foreground'}>
+      <strong
+        className={
+          invert ? 'text-surface-inverted-foreground' : 'text-foreground'
+        }
+      >
         {name}
       </strong>
       <br />

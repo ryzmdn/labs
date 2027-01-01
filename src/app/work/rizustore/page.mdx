@@ -1,0 +1,48 @@
+import logo from '@/images/labs/remeflow-mark.svg'
+import imageHero from '@/images/projects/rizustore-hero.svg'
+
+export const caseStudy = {
+  client: 'RizuStore',
+  title: 'International digital template store & bespoke engineering services',
+  description:
+    'An independent personal commerce platform selling licensed digital templates and custom web design and engineering services in USD with Stripe, Supabase, and Resend.',
+  summary: [
+    'Built with Next.js 16, Stripe Checkout and webhook synchronization, Supabase storage, and Resend transactional order emails.',
+    'Features clear personal licensing terms, rate-limited endpoints, tokenized secure file downloads, an admin catalog panel, and Vitest test coverage.',
+  ],
+  logo,
+  image: { src: imageHero },
+  date: '2026-12',
+  service: 'Next.js 16, Stripe, Supabase, Resend, Vitest',
+  testimonial: {
+    author: { name: 'Rizky Ramadhan', role: 'Founder & Engineer, RizuStore' },
+    content:
+      'Owning the full checkout-to-download pipeline with Stripe webhooks and signed Supabase links gives global customers instant delivery with zero manual overhead.',
+  },
+}
+
+export const metadata = {
+  title: `${caseStudy.client} Case Study`,
+  description: caseStudy.description,
+}
+
+## Overview
+
+RizuStore (`store.ryzmdn.net`) is an independent international storefront built to distribute editorial digital templates and bespoke web engineering services in USD.
+
+Every checkout flow is verified via Stripe webhooks, fulfilled with time-limited signed download links, and confirmed with clean transactional emails via Resend.
+
+## Architecture & Capabilities
+
+<TagList>
+  <TagListItem>Next.js 16 & React 19</TagListItem>
+  <TagListItem>Stripe Checkout & Webhooks</TagListItem>
+  <TagListItem>Supabase & Signed Downloads</TagListItem>
+  <TagListItem>Resend & Vitest</TagListItem>
+</TagList>
+
+<StatList>
+  <StatListItem value="USD" label="International Stripe commerce" />
+  <StatListItem value="Signed" label="Token-verified asset delivery" />
+  <StatListItem value="Automated" label="Webhook & email fulfillment" />
+</StatList>

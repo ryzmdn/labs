@@ -3,7 +3,7 @@ const config = {
   singleQuote: true,
   semi: false,
   plugins: ['prettier-plugin-tailwindcss'],
-  tailwindStylesheet: './src/styles/tailwind.css',
+  tailwindStylesheet: './src/styles/globals.css',
 }
 
 export default config

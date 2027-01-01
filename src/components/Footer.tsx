@@ -51,9 +51,7 @@ function Navigation() {
                 <li key={linkIndex} className="mt-4">
                   <Link
                     href={link.href}
-                    target={
-                      link.href.startsWith('http') ? '_blank' : undefined
-                    }
+                    target={link.href.startsWith('http') ? '_blank' : undefined}
                     rel={
                       link.href.startsWith('http')
                         ? 'noopener noreferrer'

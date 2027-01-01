@@ -108,9 +108,10 @@ function BuildAndAlchemy() {
           a Next.js web app.
         </p>
         <p>
-          Because AI is today’s baseline, we wire in Generative AI, Gemini-powered
-          productivity flows, and personal intelligence right into the product
-          core so users get experiences that feel genuinely smart and zero-friction.
+          Because AI is today’s baseline, we wire in Generative AI,
+          Gemini-powered productivity flows, and personal intelligence right
+          into the product core so users get experiences that feel genuinely
+          smart and zero-friction.
         </p>
         <p>
           Clean Git version control, modular dev templates (honed at Matcha Labs
@@ -120,7 +121,10 @@ function BuildAndAlchemy() {
       </div>
 
       <Blockquote
-        author={{ name: 'Rizky Ramadhan', role: 'Founder & AI Alchemist, RLabs' }}
+        author={{
+          name: 'Rizky Ramadhan',
+          role: 'Founder & AI Alchemist, RLabs',
+        }}
         className="mt-12"
       >
         We don’t just ship pretty front-ends or hacky scripts — RLabs engineers
@@ -249,8 +253,8 @@ export default function Process() {
       >
         <p>
           Zero corporate red tape, maximum shipping velocity. Here’s the exact
-          three-stage pipeline Rizky runs inside RLabs to turn ambitious concepts
-          into scalable, AI-powered products.
+          three-stage pipeline Rizky runs inside RLabs to turn ambitious
+          concepts into scalable, AI-powered products.
         </p>
       </PageIntro>
 

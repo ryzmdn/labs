@@ -43,7 +43,9 @@ function PageLink({ page }: { page: Page }) {
         >
           {formatDate(page.date)}
         </time>
-        <p className="mt-2.5 text-base text-muted-foreground">{page.description}</p>
+        <p className="mt-2.5 text-base text-muted-foreground">
+          {page.description}
+        </p>
         <Link
           href={page.href}
           className="mt-6 flex gap-x-3 text-base font-semibold text-foreground transition hover:text-muted-foreground"
